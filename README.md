@@ -53,4 +53,4 @@ Sempre em busca de novos desafios, oportunidades de aprendizado e projetos inova
 
 ---
 
-> “A tecnologia transforma ideias em soluções.”
+> “Pessoas felizes não tem o melhor de tudo, elas tornam tudo melhor”
