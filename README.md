@@ -6,7 +6,7 @@ Olá! Meu nome é Gustavo Zanotto, tenho 19 anos e sou apaixonado por tecnologia
 
 Atualmente atuo como desenvolvedor pleno em PHP, com foco em soluções web e uso do banco de dados MongoDB. Minha trajetória inclui experiência em análise de testes e automação de testes com Python usando o Robot Framework, além de vivência em desenvolvimento backend e frontend.
 
-<img scr="./gatodancando.gif" width="80" alt="gato dançando">
+<img src="https://media.tenor.com/0fRvIEcuXB4AAAAj/cat-cat-dance.gif" width="80" alt="gato dançando">
 
 ## Stack e ferramentas
 
